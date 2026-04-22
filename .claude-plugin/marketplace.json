@@ -13,11 +13,11 @@
       "name": "socketchat",
       "source": {
         "source": "github",
-        "repo": "juanheyns/socketchat",
-        "ref": "v0.0.1"
+        "repo": "juanheyns/claude-channel-socketchat",
+        "ref": "v1.0.0"
       },
       "description": "Unix-socket channel for Claude Code — host-local IPC for orchestrators, approval gates, and sidecars. Filesystem permissions replace tokens; no network config.",
-      "version": "0.0.1",
+      "version": "1.0.0",
       "author": {
         "name": "Juan Heyns"
       },
@@ -30,8 +30,8 @@
         "channel",
         "mcp"
       ],
-      "homepage": "https://juanheyns.github.io/socketchat/",
-      "repository": "https://github.com/juanheyns/socketchat"
+      "homepage": "https://juanheyns.github.io/claude-channel-socketchat/",
+      "repository": "https://github.com/juanheyns/claude-channel-socketchat"
     }
   ]
 }

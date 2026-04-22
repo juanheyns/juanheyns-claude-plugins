@@ -13,7 +13,7 @@ Personal Claude Code plugin marketplace. Curated set of plugins maintained by [@
 
 | Name | Description |
 |---|---|
-| [`socketchat`](https://github.com/juanheyns/socketchat) | Unix-socket channel for Claude Code — host-local IPC for orchestrators, approval gates, and sidecars. |
+| [`socketchat`](https://github.com/juanheyns/claude-channel-socketchat) | Unix-socket channel for Claude Code — host-local IPC for orchestrators, approval gates, and sidecars. |
 
 ## Install a plugin
 
